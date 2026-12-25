@@ -1,0 +1,5 @@
+*.bat -text
+*.mp4 binary
+*.zip binary
+*.onnx binary
+*.jpg binary

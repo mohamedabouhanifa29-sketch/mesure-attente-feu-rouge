@@ -1,0 +1,141 @@
+seconde,sortie,type
+0.4,droite,autre
+0.5,gauche,autre
+0.5,droite,autre
+0.8,droite,autre
+1.0,gauche,autre
+1.1,droite,autre
+1.1,droite,autre
+1.6,droite,autre
+1.6,droite,autre
+1.9,droite,autre
+1.9,gauche,petit taxi
+2.0,droite,autre
+2.5,gauche,autre
+2.8,droite,autre
+2.8,droite,autre
+3.3,droite,autre
+4.0,droite,autre
+4.0,droite,autre
+4.4,droite,moto
+4.7,droite,autre
+4.8,gauche,autre
+4.9,droite,autre
+5.1,gauche,petit taxi
+5.5,droite,autre
+5.8,gauche,autre
+6.0,droite,petit taxi
+6.1,droite,autre
+6.8,droite,autre
+7.4,gauche,autre
+7.5,droite,autre
+7.8,droite,petit taxi
+7.9,droite,autre
+8.0,droite,petit taxi
+8.1,droite,petit taxi
+8.3,droite,autre
+8.4,gauche,petit taxi
+8.8,droite,autre
+9.0,droite,autre
+9.1,droite,autre
+9.2,droite,autre
+9.6,gauche,petit taxi
+9.7,droite,autre
+9.8,droite,autre
+9.8,droite,autre
+10.2,droite,autre
+10.4,droite,autre
+10.5,droite,petit taxi
+10.8,droite,autre
+10.9,gauche,autre
+10.9,droite,moto
+11.0,droite,autre
+11.5,droite,autre
+11.6,gauche,autre
+11.8,droite,autre
+12.0,droite,petit taxi
+12.1,droite,autre
+12.1,droite,autre
+12.2,gauche,autre
+12.6,droite,petit taxi
+12.9,droite,autre
+13.2,droite,autre
+13.3,droite,autre
+13.8,droite,autre
+14.1,droite,autre
+14.3,droite,petit taxi
+14.7,droite,autre
+14.9,droite,autre
+15.3,droite,autre
+15.6,droite,autre
+16.3,droite,autre
+17.3,droite,autre
+17.9,droite,autre
+18.1,droite,autre
+18.6,droite,autre
+18.7,gauche,petit taxi
+19.5,droite,moto
+19.8,droite,autre
+20.4,gauche,autre
+20.5,droite,autre
+20.6,droite,autre
+21.1,droite,autre
+21.2,gauche,autre
+21.7,droite,autre
+21.8,droite,autre
+21.8,gauche,autre
+22.1,gauche,autre
+22.4,droite,autre
+23.3,droite,autre
+23.3,droite,autre
+23.8,droite,autre
+24.3,droite,autre
+24.4,droite,autre
+24.4,gauche,autre
+25.2,gauche,autre
+25.5,droite,autre
+26.1,gauche,petit taxi
+26.4,droite,autre
+27.2,droite,moto
+27.2,gauche,autre
+27.8,droite,autre
+27.9,droite,autre
+28.8,droite,autre
+29.5,droite,autre
+29.6,droite,autre
+29.6,gauche,petit taxi
+29.9,droite,moto
+30.0,gauche,autre
+30.4,gauche,autre
+30.6,gauche,autre
+30.9,droite,autre
+31.0,gauche,autre
+31.3,gauche,autre
+31.4,gauche,autre
+31.5,gauche,autre
+31.8,gauche,petit taxi
+32.3,gauche,autre
+32.4,gauche,autre
+32.8,droite,autre
+33.2,gauche,autre
+33.2,gauche,autre
+33.7,droite,autre
+33.8,gauche,autre
+34.3,droite,autre
+35.4,droite,petit taxi
+36.0,gauche,autre
+36.6,droite,autre
+37.4,droite,autre
+38.1,droite,autre
+39.5,gauche,autre
+41.8,droite,petit taxi
+43.4,droite,petit taxi
+44.8,droite,autre
+45.2,droite,autre
+45.3,droite,autre
+46.1,droite,autre
+46.4,droite,petit taxi
+46.6,droite,petit taxi
+47.5,droite,autre
+47.7,droite,autre
+47.8,droite,autre
